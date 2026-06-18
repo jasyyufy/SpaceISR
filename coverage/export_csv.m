@@ -131,8 +131,8 @@ try
     fprintf(f4, '等效基线B_eff,%.0f,km\n',         cfg.constellation.B_eff_km);
     fprintf(f4, '时均编队覆盖面积,%.2e,km2\n',      area_mean);
     fprintf(f4, 'TDOA CEP50中位值,%.0f,m\n',       cep_stats.median_m);
-    fprintf(f4, 'CEP50<200m概率,%.1f,%%\n',         cep_stats.pct_lt200);
-    fprintf(f4, 'CEP50<500m概率,%.1f,%%\n',         cep_stats.pct_lt500);
+    fprintf(f4, 'CEP50<200m概率,%.1f,%%\n',         cep_stats.frac_200m);
+    fprintf(f4, 'CEP50<500m概率,%.1f,%%\n',         cep_stats.frac_500m);
 catch ME
     fprintf('  警告：仿真汇总写入失败：%s\n', ME.message);
 end
